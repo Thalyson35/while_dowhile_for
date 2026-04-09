@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Exercício 38 </title>
+</head>
+<body>
+   <h1> Exercício 38 </h1> 
+
+   <script> 
+
+let limite = parseInt(prompt("Exibir a sequência de Fibonacci até qual número?"));
+
+let anterior = 0;
+let atual = 1;
+let proximo;
+
+document.write("Sequência de Fibonacci até " + limite + ":<br/>");
+document.write(anterior + ", "); 
+
+for (let i = 1; atual <= limite; i++) {
+    document.write(atual);
+    
+    proximo = anterior + atual; 
+    anterior = atual;           
+    atual = proximo;          
+
+    // Adiciona a vírgula se o próximo ainda estiver dentro do limite
+    if (atual <= limite) {
+        document.write(", ");
+    }
+}
+   </script>
+</body>
+</html>

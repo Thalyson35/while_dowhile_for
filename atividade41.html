@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Exercício 41 </title>
+</head>
+<body>
+    <h1> Exercício 41 </h1>
+
+    <script> 
+let limite = parseInt(prompt("Digite um número inteiro:"));
+let soma = 0;
+
+for (let i = 1; i <= limite; i++) {
+    // Se o resto da divisão por 2 for zero, o número é par
+    if (i % 2 === 0) {
+        soma += i; // Adiciona o número par ao acumulador
+    }
+}
+
+document.write("A soma de todos os números pares entre 1 e " + limite + " é: <b>" + soma + "</b>");
+    </script>
+</body>
+</html>

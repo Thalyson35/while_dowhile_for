@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Exercício 13 </title>
+</head>
+<body>
+    <h1> Exercício 13 </h1>
+
+    <script> 
+let numero = parseInt(prompt("Digite um número inteiro:"));
+
+document.write("Os dígitos do número são: <br/>");
+
+if (n === 0) {
+    document.write(0);
+}
+
+while (n > 0) {
+    let digito = n % 10; // Obtém o último dígito 
+    document.write(digito + "<br/>");
+
+    n = Math.floor(n / 10); // Remove o último dígito 
+}
+    </script>
+    
+</body>
+</html>

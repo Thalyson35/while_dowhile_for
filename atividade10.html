@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Exercício 10 </title>
+</head>
+<body>
+    <h1> Exercício 10 </h1>
+
+    <script> 
+let anterior = 0;
+let atual = 1;
+let contador = 1;
+const totalNumeros = 20;
+
+document.write("Os 20 primeiros números da sequência de Fibonacci:<br> <br>");
+
+while (contador <= totalNumeros) {
+    // Exibe o número atual
+    document.write(anterior);
+
+    // Se o contador for menor que 20, coloca a vírgula e o espaço 
+    if (contador < totalNumeros) {
+        document.write(",&nbsp;");
+    }
+    // Lógica para calcular o próximo da sequência
+    let proximo = anterior + atual;
+    anterior = atual;
+    atual = proximo;
+
+    // Incrementa o contador para garantir que pare no 20º
+    contador++;
+}
+    </script>
+</body>
+</html>

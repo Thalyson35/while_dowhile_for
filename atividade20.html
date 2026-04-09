@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Exercício 20 </title>
+</head>
+<body>
+    <h1> Exercício 20 </h1>
+
+    <script> 
+let numero = parseInt(prompt("Digite um número para ver a tabuada:"));
+let contador = 1;
+
+document.write("<h2>Tabuada do " + numero + "</h2>");
+
+do {
+    let resultado = numero * contador;
+    
+    // Exibe o cálculo da tabuada 
+    document.write(numero + " x " + contador + " = " + resultado + "<br>");
+    
+    contador++; // Incrementa para o próximo multiplicador
+} while (contador <= 10);
+    </script>
+</body>
+</html>

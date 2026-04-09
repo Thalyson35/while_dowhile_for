@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> Exercício 7 </h1>
+
+    <script> 
+let numero = parseInt(prompt("Digite um número para verificar se é primo:"));
+let contador = 1;
+let quantidadeDivisores = 0;
+
+while (contador <= numero) {
+    if (numero % contador === 0) {
+        // Se for divisível, conta mais um divisor
+        quantidadeDivisores++;
+    }
+    contador++;
+}
+
+// Verifica se teve exatamente 2 divisores (1 e ele mesmo)
+if (quantidadeDivisores === 2) {
+    document.write("O número " + numero + " <b>é primo</b>.");
+} else {
+    document.write("O número " + numero + " <b>não é primo</b>.");
+}
+    </script>
+</body>
+</html>

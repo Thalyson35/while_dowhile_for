@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Exercício 37 </title>
+</head>
+<body>
+    <h1> Exercício 37 </h1>
+
+    <script> 
+let numero = parseInt(prompt("Digite um número inteiro positivo:"));
+let contadorDivisores = 0;
+
+if (numero <= 1 || isNaN(numero)) {
+    document.write("O número " + numero + " não é considerado primo.");
+} else {
+    // O loop testa todos os números de 1 até o número digitado
+    for (let i = 1; i <= numero; i++) {
+        if (numero % i === 0) {
+            contadorDivisores++; // Se for divisível, aumenta a contagem
+        }
+    }
+
+    if (contadorDivisores === 2) {
+        document.write("O número <b>" + numero + " é PRIMO</b>.");
+    } else {
+        document.write("O número <b>" + numero + " NÃO É PRIMO</b> (ele possui " + contadorDivisores + " divisores).");
+    }
+}
+    </script>
+</body>
+</html>

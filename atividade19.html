@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Exercício 19 </title>
+</head>
+<body>
+    <h1> Exercício 19 </h1>
+
+    <script> 
+let contador = 1;
+let somaTotal = 0;
+const totalNumeros = 5;
+
+do {
+    // Solicita o número ao usuário
+    let numero = parseInt(prompt("Digite o " + contador + "º número inteiro:"));
+    
+    // Acumula o valor lido
+    somaTotal += numero;
+    
+    // Incrementa o contador para controlar as 5 repetições
+    contador++;
+    
+} while (contador <= totalNumeros);
+
+// Calcula a média aritmética
+let media = somaTotal / totalNumeros;
+
+// Exibe os resultados
+document.write("A soma dos números lidos é: " + somaTotal + "<br>");
+document.write("A <b>média aritmética</b> é: <b>" + media.toFixed(2) + "</b>");
+
+    </script>
+    
+</body>
+</html>

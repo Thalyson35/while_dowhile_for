@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Exercício 14 </title>
+</head>
+<body>
+    <h1> Exercício 14 </h1>
+
+    <script> 
+let numero = parseInt(prompt("Digite um número para calcular o fatorial:"));
+let resultado = 1;
+let contador = numero;
+
+// O fatorial de 0 e 1 é 1 por definição
+if (numero < 0) {
+    document.write("Não existe fatorial de números negativos.");
+} else {
+    while (contador > 1) {
+        resultado = resultado * contador;
+        contador--; // Diminui o contador para multiplicar pelo próximo número abaixo
+    }
+
+    document.write("O fatorial de " + numero + " é: <b>" + resultado + "</b>");
+}
+    </script>
+</body>
+</html>

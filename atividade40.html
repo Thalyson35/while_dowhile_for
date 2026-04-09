@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Exercício 40 </title>
+</head>
+<body>
+    <h1> Exercício 40 </h1>
+
+    <script> 
+let anterior = 0;
+let atual = 1;
+let proximo;
+let resultado = "";
+
+document.write("<h2>Os 20 primeiros números de Fibonacci</h2>");
+
+for (let i = 1; i <= 20; i++) {
+    // Adiciona o número atual à nossa lista de exibição
+    resultado += anterior;
+
+    // Coloca vírgula e espaço, exceto no último número
+    if (i < 20) {
+        resultado += ",&nbsp;";
+    }
+
+    proximo = anterior + atual;
+    anterior = atual;
+    atual = proximo;
+}
+
+document.write(resultado);
+    </script>
+</body>
+</html>

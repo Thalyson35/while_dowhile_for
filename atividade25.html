@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Exercício 25 </title>
+</head>
+<body>
+    <h1> Exercício 25 </h1>
+
+    <script> 
+let termo1 = 0;
+let termo2 = 1;
+let contador = 1; // Controla quantos números já foram exibidos
+
+document.write("Os primeiros 20 números da sequência de Fibonacci:<br>");
+
+do {
+    // 1. Exibe o termo atual
+    document.write(termo1 + "<br>");
+
+    // 2. Calcula o próximo número da sequência
+    let proximoTermo = termo1 + termo2;
+
+    // 3. Atualiza os termos para a próxima rodada
+    termo1 = termo2;
+    termo2 = proximoTermo;
+
+    // 4. Incrementa o contador
+    contador++;
+
+} while (contador <= 20);
+    </script>
+    
+</body>
+</html>

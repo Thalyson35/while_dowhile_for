@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Exercício 22 </title>
+</head>
+<body>
+    <h1> Exercício 22 </h1>
+
+    <script> 
+let numero = parseInt(prompt("Digite um número inteiro positivo:"));
+let contador = 1;
+let totalDivisores = 0;
+
+if (numero <= 0) {
+    document.write("Por favor, digite um número maior que zero.");
+} else {
+    do {
+        // Verifica se o número é divisível pelo contador atual
+        if (numero % contador === 0) {
+            totalDivisores++;
+        }
+        contador++;
+    } while (contador <= numero);
+
+    // Um número primo tem exatamente 2 divisores (1 e ele mesmo)
+    if (totalDivisores === 2) {
+        document.write("O número " + numero + " <b>é primo</b>.");
+    } else {
+        document.write("O número " + numero + " <b>não é primo</b>.");
+    }
+}
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Exercício 15 </title>
+</head>
+<body>
+    <h1> Exercício 15 </h1>
+
+    <script> 
+let somaIdades = 0;
+let contadorPessoas = 0;
+let continuar = true;
+
+while (continuar) {
+    let nome = prompt("Digite o nome da pessoa (ou 'fim' para encerrar):");
+
+    // Verifica se o usuário quer parar antes de perguntar a idade
+    if (nome.toLowerCase() === "fim") {
+        continuar = false;
+    } else {
+        let idade = parseInt(prompt("Digite a idade de " + nome + ":"));
+        
+        // Acumula os valores para o cálculo final
+        somaIdades += idade;
+        contadorPessoas++;
+    }
+}
+
+// Verifica se alguma pessoa foi cadastrada para evitar divisão por zero
+if (contadorPessoas > 0) {
+    let media = somaIdades / contadorPessoas;
+    document.write("Total de pessoas: " + contadorPessoas + "<br>");
+    document.write("Média das idades: <b>" + media.toFixed(2) + " anos</b>.");
+} else {
+    document.write("Nenhuma pessoa foi cadastrada.");
+}
+    </script>
+</body>
+</html>

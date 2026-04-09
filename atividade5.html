@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Exercício 5 </title>
+</head>
+<body>
+    <h1> Exercício 5 </h1>
+
+    <script> 
+ // Lê o número que o usuário deseja ver a tabuada
+let num = parseInt(prompt("Digite um número de qual tabuada deseja:"));
+let contador = 1;
+
+document.write("Tabuada do " + num + ":<br>");
+
+while (contador <= 10) {
+    let resultado = num * contador;
+    
+    // Exibe a linha da tabuada (Ex: 5 x 1 = 5)
+    document.write(num + " x " + contador + " = " + resultado + "<br>");
+    
+    contador++;
+}
+    </script>
+    
+</body>
+</html>
